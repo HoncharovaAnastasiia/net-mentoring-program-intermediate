@@ -1,0 +1,6 @@
+@HostingAndDeployment.IisServer_HostAddress = http://localhost:5120
+
+GET {{HostingAndDeployment.IisServer_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
