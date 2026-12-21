@@ -1,0 +1,6 @@
+@HostingAndDeployment.Docker_HostAddress = http://localhost:5283
+
+GET {{HostingAndDeployment.Docker_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
